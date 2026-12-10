@@ -31,4 +31,4 @@ React · Next.js · TypeScript · Tailwind CSS · Motion · React Native · Node
 
 ---
 
-[mateo-escalas.fr](https://mateo-escalas.fr) · [LinkedIn](https://www.linkedin.com/in/mateo-escalas) · [X](https://x.com/mescalas) · [Email](mailto:contact@mateo-escalas.fr)
+[mateo-escalas.fr](https://mateo-escalas.fr) · [LinkedIn](https://www.linkedin.com/in/mateo-escalas) · [Email](mailto:contact@mateo-escalas.fr)
