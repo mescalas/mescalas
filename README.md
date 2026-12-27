@@ -14,13 +14,13 @@ Frontend developer at **Oppus by Lefebvre Dalloz**, where I build React & TypeSc
 
 ### Selected work
 
-- **[Apogee](https://mateo-escalas.fr/apogee)** — *React Native · TypeScript · Tailwind CSS · Postgres*  
+- **[Apogee](https://mateo-escalas.fr/projects/apogee)** — *React Native · TypeScript · Tailwind CSS · Postgres*  
   Esports, live. Every score, draft and result from League of Legends, CS2 and Valorant in one calm, fast app.
 
-- **[Casa Gioia](https://mateo-escalas.fr/casa-gioia)** — *Brand identity*  
+- **[Casa Gioia](https://mateo-escalas.fr/projects/casa-gioia)** — *Brand identity*  
   Brand identity for a Mediterranean catering and grazing-table studio in the South of France.
 
-- **[Lucarne](https://mateo-escalas.fr/lucarne)** — *Design & development*  
+- **[Lucarne](https://mateo-escalas.fr/projects/lucarne)** — *Design & development*  
   Interface and identity for a TV app, designed to be used from the couch with a remote.
 
 ---
